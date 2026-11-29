@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T01:29:26Z",
+  "generated_at": "2026-11-29T05:21:02Z",
   "articles": [
+    {
+      "id": "a7894e9281123d76",
+      "title": "商业秘密｜从抢船到抢港，全球航运巨头争夺新战场",
+      "summary": "",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2YzWHF6VTFxNDdYbjZiWFJtNjd3MWxIVXNwNTFyNzRDTGxGTGhDYVZGZlFIWVVNdEVybHBkQnNuS3R1TnplRG9OU0RTd1ZqZ0RuWldQbnZjNWZ3TW1rMWNmWGtUazJmUm9HNmNmQVRLRHhUS3hXdzVmQ0s3SU83RDBDZnRjSVpL?oc=5",
+      "published_at": "2026-11-29T04:53:00Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "0f7e07ee3738ebf6",
+      "title": "苏伊士航线回归反致欧洲港口拥堵 | 航运界",
+      "summary": "",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOUFNUXpGbEhubmpkcnZxbkhjMWFDTXJ6N1dVTkM5NHZUNS02U1AxdjA0ZFpScEJuTHJ2ZkRZSEJMX2FkcVpGNUo2RTVmZnk5Nm5JUzRISmJmaktkY2hCZVRSc2VEUF9yeVM0ekpNWDNBX2twNUY1Tm5rbTBpYUhfS19uVHFYNnRFTnIzVg?oc=5",
+      "published_at": "2026-11-29T03:54:22Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "2b7cf601ae088afc",
+      "title": "“中国直购货物3分钟通关”…CJ大韩通运瞄准亚洲物流枢纽- 阿视亚经济",
+      "summary": "",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91X3JvUjRmWEZfU2JYbVFrb0c4RWVVR0JzeGFvVG5aemlxWkJtdERQdFdlR0JwVHZvVkd2UC1Lb2gycklVV25yQ2Y3TjhGaFo0VWV6WE9JY1ZnVlFwZWI0VXhyaXU?oc=5",
+      "published_at": "2026-11-29T01:00:00Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
     {
       "id": "4a8915c323ff08e2",
       "title": "超讯科技（603322.SH）新增一起对外投资，被投资公司为深圳超讯芯矩计算科技有限公司_公司新闻",
@@ -69,6 +102,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "4f1df27c281e5807",
+      "title": "合资战略升级 日韩合资车企借中国供应链反哺全球|直击2026广州车展",
+      "summary": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTnMzNU1Pd0xNdzlTZ29XVFFhMGRudGQ5SjJoYXFTOWhCRENBMV8taktqU0tZMC1SNEVMQ3BzREVoOWlmTFVyZw?oc=5",
+      "published_at": "2026-11-28T12:55:00Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "786acc47e53d0db4",
       "title": "深圳首趟集拼跨境电商海铁联运班列开行",
       "summary": "",
@@ -102,6 +146,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "9a49381d6e6aa5ec",
+      "title": "中国华贸物流开通张家港至欧洲及北非散杂货运输专线",
+      "summary": "",
+      "source": "维度网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYUNyelk1QV9iMjdicXJhWkpfWHZLWWgtTDJtcGVtd3FwV1BaVkxVM3dKOHV3cUZ1UGIwMTJDeDJyNURRN19oZWltZGdSa2QzRy1zMHI4Vko?oc=5",
+      "published_at": "2026-11-28T08:29:00Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "bf65e35b5f59b254",
       "title": "中信集团再添2家领航级智能工厂，总数居全国企业首位",
       "summary": "",
@@ -113,12 +168,12 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "f30cb19d8b983794",
+      "id": "90440afd352dfe69",
       "title": "累计到发货16万吨、8396标箱！正式开通运营一周年，张家港北站货场跑出货运“加速度”",
       "summary": "",
-      "source": "紫牛新闻",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rUzV6S2lmYVVFdDBWMmNOZmFJVEFNNmdrWUxPbzllZnM0R3JqUzUwZWNrN3VsX0hlY0ppb2dId0R3QUpCdWtWZDFibnJqazVSOHRUczdfVnBqMDI5VndpTHVGdExVdFIxNnBmLVVEbDhoTWxBd1hxeg?oc=5",
-      "published_at": "2026-11-28T09:48:00Z",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTJoeWQ5NzBCLXFRVUh3NHNRZTg1cHNBcGlRNjdUSXhTQjZSZTk5YVJ6ZlNQQlZqaEdqTnVZZk10VXpmcHRnVU1JUVdNWWNRVURHcTB4S0xMLUdqRjBaZlo5ZldiNWVkMDhaa0FseUpONmlFeTUyWHdYQmVHVlVvWkJPa2ZyNVhhckpmLQ?oc=5",
+      "published_at": "2026-11-28T09:48:22Z",
       "category": "物流风险",
       "language": "中文",
       "origin": "RSS自动聚合"
@@ -146,11 +201,11 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "4e589e4246045340",
+      "id": "accd637206a36523",
       "title": "从光伏板到塑料瓶：海外采购商在苏州寻找循环经济新方案",
       "summary": "",
-      "source": "中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZzRnSFRmVmJOcjhXcXVORVI1cWRyME5rQ2dFN1g1cFJEX3NWaWJDSGJnVFMzNnROcE9PZktUYXBhcVB3UHdCOEJzczVHeXB1bmtLRjFCS19CdllYZTAtb1k4dGN0STlW?oc=5",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3JkZzd3SnFjMllENGROQzdHVlZLdUcwbmlVd3E2eEJWQzAwb1Y3aU5NSHFtSFE5clFtV1ZYc3NHcGhTMlpMLURzTF9HZTBTcWF5YmdFZlBURnpxdXo0THktaVNXRGswbXpFdFJPZDdZSVplX1dkX2toX0Z0WUh0cFVCX3hfQ0ZU?oc=5",
       "published_at": "2026-11-28T04:52:50Z",
       "category": "科技原料",
       "language": "中文",
@@ -590,7 +645,7 @@
       "title": "制冷剂换代、胶水会“松手”：绿色供应链里的中国验证价值",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmVmRE5aY1ZaYXZOQUE2RHJNUWpEQ3lremU4dkpvcmxmRmdWRURhNXVMeElxRVd6Qmg1QWQxWkdsV2poTHQ3Tll1VUg0c0xtbUFhLXdyblVsQXZ3clFYRE1GRVNOY2lKQW1xSi11U0d5cDRGb2RYT1Fib2dldWxSN3NWVDJzUjh1?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObUN0MTdXR3IyQlJ2ZHlXeWx2V2dldTJ3U09kZTN5ekMwem94MC1QRW4xVnUxNktsS29kOWNUTm8yRVRhd3dxeGtoNTBwblluQm85b1JIZmtjX0ZGR2xvZF8wSnhCQWNxSGJVSUdSOXpYS0lYTWxzaV9LT1p3Ny1idjUwQndtN1RrWmY4?oc=5",
       "published_at": "2026-11-27T10:11:00Z",
       "category": "综合",
       "language": "中文",
@@ -744,7 +799,7 @@
       "title": "山东港口新内陆港揭牌，开通新班列",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVNSM3Z1dWhmZF9SMmhOQjI1QmVoeXA0d3dUamRXdVhvV2EwYUQ5djEya01NZzhsUVI0SzE4SFpIWjZzdm1TenBqTHhYb1o2MTd6R0JON0w2WVpxLUxjNmtMaG9weXQta2dscWpMX3dXdGdMZjY0ZUNfZkxZUTYwcUxrYUFTSjRP?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YSGNaMlA0ZFB3MFZwdmhaclFWeXctU3p2MGl4Y0I0Q191VGx2THA0UnRyNFh4dVRpeU1LNlVaZG9MdGxaN29xMUdWb1Yxbm1wa2c?oc=5",
       "published_at": "2026-11-27T09:33:04Z",
       "category": "物流风险",
       "language": "中文",
@@ -857,6 +912,17 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PeUV4eGdYakdLdU5SNkduS3dINlZ2dmFfX2ZIM2hCdGhyYkJobjl0VGhIc1NwaERhYmlRaW1aa0JBOTlHWWo4RDJ3ei1EMW5RYVVRTFYyNm9YWFVSYVBEYVhkT0FDYVJIS0oyWFZRUktFZU9ReWZ4dw?oc=5",
       "published_at": "2026-11-27T08:03:40Z",
       "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "9710af373d0a51c1",
+      "title": "全国仅8个城市（群）入选 烟台跻身新一轮国家综合货运枢纽补链强链首批城市",
+      "summary": "",
+      "source": "凤凰网山东",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92ampBcXV0dlhMSkNoQVpjOFZZbnM4QlduUHlkREZ1cmRBMzVWWEZpeHY2WENBNGRoNE9QTkFMTHI1aE01YVpWbW1R?oc=5",
+      "published_at": "2026-11-27T07:47:28Z",
+      "category": "物流风险",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -1708,10 +1774,10 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "1ec45123bf70e6ac",
+      "id": "0b638184248600d2",
       "title": "阿联酋航空SkyCargo货运部搭建6,200吨级“空中桥梁” 每周逾百班航班助推“中国制造”通达六大洲",
       "summary": "",
-      "source": "CARNOC.com",
+      "source": "民航资源网",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJdHZlYW1VLTVjcFFocDREbEtHeG5hYlhiWkJ4R0xJNmYzc2VVZFYwYWJnN1dEa3NIVExqaUwzRHQzWjFweEhNU0Vn?oc=5",
       "published_at": "2026-11-26T12:24:00Z",
       "category": "物流风险",
@@ -1913,72 +1979,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NdEVOMGM3M3FPU01xeExvT21xZFY1djJiOFZ6c3VXMjRpOVdtNkhVZDVZVjhrNDYwZlNfM0FkbVR2RC1sR0c2cXhHQXlyRVRqdzBiLThMcVItTnN6Y2VLaVhWOGtaSU9KSWxJZGhKUkdHb2RUQ1E?oc=5",
       "published_at": "2026-11-26T08:08:18Z",
       "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "e370830d08751acf",
-      "title": "戈壁陆港通四方 昆仑山下物流忙——2026格尔木高质量发展媒体行走进格尔木国际陆港",
-      "summary": "",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVpia3ZSbWlfaFdwZU9QMDZ5alh6cEhYY2N0X1h1VGlTZFo3bXMtem95cWhZaXpqM2kybF83LVY4QmpTa2lPdXJvWU9tLUcwenRVZ2dVV252b002ZElENklSWUhxYzV4SjFhZm9UMGdYNXF1Y2tQSG9JVU9hMVgtLUZRUl9IclphcS1r?oc=5",
-      "published_at": "2026-11-26T08:05:00Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "df464c750e08af6b",
-      "title": "一汽旗新动力与广汽祺盛动力签署战略合作，供应链协同助力全球化出海布局",
-      "summary": "",
-      "source": "网通社",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YZnBMVzRYSS0zUk9MREQwejZ5RWpZMVVuQWJhLW5VdkNnY2dkM0lCMkh3OEhNVDZpOWtIQkJqZ0dCM0p0Mm1XWThQb1dXMU0xUC1aVGhlVXQ?oc=5",
-      "published_at": "2026-11-26T08:00:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "2c2dc715685aa568",
-      "title": "美国加强出口管制外媒：台积电、三星暂停部分对华芯片出货- 产业链",
-      "summary": "",
-      "source": "光通信Pro",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1dUVVaWFxYlBQdW9yVkU1Vkc0cmlmdnA5RGZzWWdXX2RfRVJ6bEFvS0dvMnVCcUtBelJ6dHF1VE5uLWxtdE4xWHFVbVZ5cm9jVXloUGpwUQ?oc=5",
-      "published_at": "2026-11-26T08:00:00Z",
-      "category": "贸易政策",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "dac0ae3b04dc68c3",
-      "title": "【高端访谈】京东集团副总裁、京东工业战略与业务发展负责人任涛：AI+数字化让中国企业有能力把高复杂度的供应链体系转化为高可信度的绿色数据源",
-      "summary": "",
-      "source": "中国金融信息网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xQUZHTDFoN2cza19iSW9wN1dtYzlKTi1PekFxcUtEOXQyeWVCZ3lsVWF6VVdFdm5FWWF1Vzl2UXZVLU9sTlBkdlRDaEtadlk4azVGT21fNkRTc05BVWduWDRxTlVEenZ0eC1VcQ?oc=5",
-      "published_at": "2026-11-26T06:19:00Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "c34bf91258ed1ce2",
-      "title": "摩洛哥国家铁路局与马士基签署铁路货运合作备忘录",
-      "summary": "",
-      "source": "维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Pd0hIbnQwaFpEUExhUWJYV0pFRC1tRHlkaWlwZjhxallZMWhCaTZYU3lxRS1iXzV2SFFEaGx0M1UwQlA5ZzhfLUdCeUo0SkVIT01rX05rNlY?oc=5",
-      "published_at": "2026-11-26T09:37:00Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "f476b667a7ee5e82",
-      "title": "美国针对韩国对华贸易施加供应链压力",
-      "summary": "",
-      "source": "亚洲日报",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oODA0X1pzTUc0X2NJdUI1VURGYWN2TThKcWJwT2ZTMFJESlRnaUhCV0c3a2xUbUpQZHZHMi1reEFUUlpNTGpYeWNIM2l5Tlkyd0R4Z3RZaEl5RnM?oc=5",
-      "published_at": "2026-11-26T07:04:10Z",
-      "category": "贸易政策",
       "language": "中文",
       "origin": "RSS自动聚合"
     }
