@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T14:23:01Z",
+  "generated_at": "2026-12-01T18:13:38Z",
   "articles": [
+    {
+      "id": "bf69c4d22b04e686",
+      "title": "洋山港国际航行集装箱船舶进出港安全准点指数（11.27-11.29）",
+      "summary": "",
+      "source": "微博",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmZrS0txQjRBU3FybG1lWGpTN3VFZlVOTmctYjVaaEhIRzV4REpURmJNRFcyLWNWZnlvVVBZNEphVUdHS0FoUzhLN1FQd0ViM0hobjJiQUlyMWZHeENwX3hTVG1aN2JGai1jWTJ3OHc1QjhLWU5GRnZfS05TSzU4VWUxdU8?oc=5",
+      "published_at": "2026-12-01T15:15:05Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "8e591643a4ce81ae",
+      "title": "AI 时代 ECCN 识别中的律师专业价值——兼谈BIS 半导体出口管 制新规下的ECCN 分类审查最新实践",
+      "summary": "",
+      "source": "Lexology",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0hUX2Z1emo5NFBBOEZzS2U2N0c4OThvTWZra19JRnByUUxhY25xZlhfSmZtbnFTUjhFZW5SQVNpWmUxUEYzTHZBOFMwcXhqeTN2RHBoSUl5S2l2OE8tSG5yUldqWm1FTjlkeWF3X204MEZrUXl1N1FGUXY1YndXZVhqcy03N0RUR0xF?oc=5",
+      "published_at": "2026-12-01T14:38:29Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
     {
       "id": "28cb3673ed533d06",
       "title": "泸州农商银行惠支付云喇叭采购项目（入围供应商第二阶段采购） 询价采购",
@@ -10,6 +32,17 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yNlR3bHRhT09xVEZjOFlEcWVRSjJKak8tLWxZbEtTbi1zdWZkekZNbVAyNGFPNG1XQ2lpbDJnVnliQVBIZUhpcFJTRkI5djItOUFNSnpJa1RzbDdtUXhnR2FRdw?oc=5",
       "published_at": "2026-12-01T10:32:57Z",
       "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "2ce8a169209b0707",
+      "title": "美国准备对数十个贸易伙伴加税，新一轮关税最快本周出炉-市场参考",
+      "summary": "",
+      "source": "金十数据",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QakdWclVmYkw4RHRFLW96aXo2NGhCMDROUVZreFZnUndjODlFN3dlcGdkQUd4bjJhSVExWDMtc1hDbDgzMzkwS1l4VDBoR2s?oc=5",
+      "published_at": "2026-12-01T12:06:48Z",
+      "category": "贸易政策",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -80,11 +113,11 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "f3095ee843c499e9",
+      "id": "56942d88697486ba",
       "title": "关键矿产日报：西芒杜铁矿首发欧洲，MMG收购巴西镍业务延期",
       "summary": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05pd1lOT2ZEUVhOdkpJQl8waGJxbmhTZVVYMXdwb1o0NEM5bFNHdEhtemFRcktwZWJrNllfNEN2T1Rmb1JnZEQ5ODNDWi1MaHg3eEFvUFYteWdYdXd2SjhBZDJzVEZtMHVfOVFQbnhaOUI0Y3hEdlVmWnlOenpfWGlGYmZXR09xS3c?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampmNklvRk1Cbzl3ek9iSnRyRVhiS2s4T1NVM1VOd2JsOXZ5aFlJajBMbksxT3JVUmJFb0dwWUhyMmN4Y2I2NjY4d1pHM1pkNlBfZGV4VkZMb2lELW5BVXhzV09uc3pLWGx6OE40S280eUV5S0ZmU2syRWp3SVlWdkhFbmZxZmdn?oc=5",
       "published_at": "2026-12-01T10:39:31Z",
       "category": "科技原料",
       "language": "中文",
@@ -142,6 +175,17 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTm83UEdmNEd1U0NESXR0eE5RWjRSa2ViSm8xMk5ibTRQVTBFMkhOc2RGVDRpcWV4N0JzR3Z5eEZVNWYxemx3YXhkUVVEUDBJdVgtaWJndTlvNFdqaWI3UVdRZU1wYjdyS3fSAWdBVV95cUxNblRScDBXX1AwU2pON0YydzBhMXcwN2U4azBBdV9VV2F4bFNDWF8zSThHRndiaGtza0hvMDRiN2ZaRk9LelNQQzZ4R1RaekE1cGZhMklXOThpbERvY3c0RTBnZWlteHh3?oc=5",
       "published_at": "2026-12-01T07:25:54Z",
       "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "5eddd1d5bbd6caaf",
+      "title": "波德申AI智能港口 货运效率料提高30%",
+      "summary": "",
+      "source": "e南洋",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yeTliWWFkbHRuSEU3THB1bmhmd2hXZGk2WFNva2hhNTUyX1dVTloxb0lPZXo0UERMc0dmTUcyS0VlMU5CendySkZKcjFMOUNta2swbDhwcmpNdVFaY2pGamd3Yw?oc=5",
+      "published_at": "2026-12-01T08:57:16Z",
+      "category": "物流风险",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -234,6 +278,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "f8d2dd180108bca3",
+      "title": "泰国总理会见中日汽车制造商强调支持多元化汽车技术发展_国际财讯",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ibXg1VTZzTVJpSFhGR1Z3akdiZ01rdUY5Z0p4c283MVdHRGhqY3BqaklSWnBLSGNyOEZnUnZfWXgyMnRRM1d3YXJ3WGRYSGpoR3k0TVFPdnc0Q2dQSjBVV3M0SW0?oc=5",
+      "published_at": "2026-12-01T07:52:00Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "f18dc8341f49b75f",
       "title": "新华语典·“典”赞中国｜从“物流之都”到“虚拟海港”：解码临沂商城的开放跃迁",
       "summary": "",
@@ -252,6 +307,17 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95VDhMWGpHV0FGNzFlLXRXU2JfUHkzdUc4Z19hTG9jQlNkNTU4UVJwNWZXeWdIaW9WeUdybWl5YnpFWjkyT1lBeEVZY3A1SkpnZlBxZHh5al9pcHA1THBMb1lB?oc=5",
       "published_at": "2026-12-01T06:37:09Z",
       "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "157485fd4632be86",
+      "title": "比亚迪吉利无缘！奔驰日产墨西哥工厂，越南VinFast拿下",
+      "summary": "",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03dzJXN2xoTk43b0ZKLWpiYy1TdFpyLTZRdTdKQkhrRDdkYXdNUGdVcklQMGFpUEU4cXJucHVtbHY2bE9scm1va2pTUGtFaEVuUVpfUGJmT3Zja2M?oc=5",
+      "published_at": "2026-12-01T05:53:23Z",
+      "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -439,6 +505,17 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTHl6d1VMdGc5MUxLcGRyQk50VmZ6Q19GTEJXVDdxXzNlc3VfTFpRT0RyRV8yb2wyRHNZVHNmMklMZDQ0bnBqcmpqZjFjVTdjNXMtLU1aaVlfaXlVUUZySzYyN0hiblJQekFj?oc=5",
       "published_at": "2026-12-01T00:29:37Z",
       "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "44f2d79c091d7066",
+      "title": "10月新能源汽车产销同比双增汽车ETF富国募集进行中-公司动态",
+      "summary": "",
+      "source": "证券市场周刊",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wVGw5QnVzbXBXWkdMcW9HRC03S3FMRkJMUUZ0cEhBMkw5RkdBQXk2M0ZGNGY0UGE2ajN6XzRrVnRlNkdhUjE3djRWYXc0TzVPWXZvc2w0dEFMWlRsRzdYbmFJMGhLdw?oc=5",
+      "published_at": "2026-12-01T02:10:00Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -788,7 +865,7 @@
       "title": "贸促会：关税措施对经贸摩擦的影响降至2025年1月以来新低",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yc1F4bUhkVHRuSW5oem1vWmg1MzVqdUFxQmpRVEdzT1NpR2VmS1Q2TlRhY1JVNWNoNk5HaXQ2SmdacTJRRlZsZm5tLVJCLWd2Mmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQay1FeGJtb1Ytc282UGRUQjN3LUN2SU50alN4SHdxbF9oLTVoaDI0SmNQNEZDalNGemt0cmg3eGNwcnk0aTNsTkt3eWN6b3czWjV1OEJ1bi1GTDJNQVUxc1huSWwxLVZwLUhJa01PX1h2M3E1R1Z0bXk4TzVtUUFkVmVyc2h6UGZfb1Vj?oc=5",
       "published_at": "2026-11-30T09:59:00Z",
       "category": "贸易政策",
       "language": "中文",
@@ -1774,11 +1851,11 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "cf4e0882adf13da4",
+      "id": "0f7e07ee3738ebf6",
       "title": "苏伊士航线回归反致欧洲港口拥堵 | 航运界",
       "summary": "",
-      "source": "手机搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wcHpxOXZ2TlNmX0dVbkFuTW8zM2pDdkJzX0NDenZ3YlJFZTg4YjdxeHptRXZrd0RSeHFrLTl0ZEYwTkhGVExHWVlYWERONkkzamE4eHBR?oc=5",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOUFNUXpGbEhubmpkcnZxbkhjMWFDTXJ6N1dVTkM5NHZUNS02U1AxdjA0ZFpScEJuTHJ2ZkRZSEJMX2FkcVpGNUo2RTVmZnk5Nm5JUzRISmJmaktkY2hCZVRSc2VEUF9yeVM0ekpNWDNBX2twNUY1Tm5rbTBpYUhfS19uVHFYNnRFTnIzVg?oc=5",
       "published_at": "2026-11-29T03:54:22Z",
       "category": "物流风险",
       "language": "中文",
@@ -1902,83 +1979,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53Uk00eVBCMlA1OE1ia1JEanRHUS1DTUN3S250cW91cGx4SU5kblF1RG9pUWJrODlmUzk2bTlpS016aXJMRWR3UkF4cHZ4SU5BcjF3a1h6eF9mNHlPXzdjSXdmT2Q?oc=5",
       "published_at": "2026-11-28T20:01:03Z",
       "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "851f263c9403aff0",
-      "title": "超讯科技（603322.SH）新增一起对外投资，被投资公司为深圳超讯芯矩计算科技有限公司_公司新闻_财经",
-      "summary": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWMExyOThoRGQzT0xFSklwNTk1VEtVSzVRT1o4bUtfRFdQQ093c21aR1R2TFg2S1BzRHhJaE5SUkQ0bzBlc2tpc1VRbXkxTWtoWHhFRHJYX3J1bXlSTGFNYw?oc=5",
-      "published_at": "2026-11-28T20:01:03Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "fc810cf40a42a531",
-      "title": "海达股份（300320.SZ）新增一起对外投资，被投资公司为中科触曼（深圳）科技有限公司_公司新闻",
-      "summary": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91M1Z6OUE3WE5SRlhydGotZlFMYXNwQlZEY1o1REI2eldXNzd0TDVuMS0zaHZzb3JfbjV1N0RrYUhZZkZPSmlITTRweHhIbHc1bWxCRUlDbjd2WWhqOTRwZ1NpSXc?oc=5",
-      "published_at": "2026-11-28T20:01:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "b8d913c48e372519",
-      "title": "海达股份（300320.SZ）新增一起对外投资，被投资公司为中科触曼（深圳）科技有限公司_公司新闻_财经",
-      "summary": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YNTBRLVBwcVBfOEFhTXRxRHBtUjVpUUJhWWI1UzhkejRQY1hzYUd2emJfM3J0Ti1WTUFMTW9xSzBpb1dmaWY4OG81MVVscTg0RXVkWi1MVkZxSUp1VE5tdw?oc=5",
-      "published_at": "2026-11-28T20:01:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "e98ab7cecfec2e14",
-      "title": "电池供应链董事长是虚构人设？起底技工组彩蛋篇|徐里里Air|Nap 阿占|比亚迪|小米|电池供应链_新浪新闻",
-      "summary": "",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LQzVkZkVUX1JncTAzN0RxZzhBNzJfVHVjbkNhQkxFamhNZklya185ODVhbzVuUDdUbTFDNnRnUFNMZWYtbUY2OHJzcFc2NTRXTERtejZVbTFjNWFfS1B4OVhoNA?oc=5",
-      "published_at": "2026-11-28T16:38:00Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "96fbc736c2b90ca8",
-      "title": "约翰内斯堡矿业峰会开幕，重点关注市场、供应链和矿业的未来。",
-      "summary": "",
-      "source": "Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd24xQm5IbUlEcXRjODNxUm8wd1JCa29Xd2w1MDNOYk04S1hKTG9RRUgtOXg0MUZBSHB4Z3c3amxmQkw0ajM1dzdSQk1pUHNabkpsS0YxekxLVG0xVEJrOTBTcU53M0N1WEwyRzNtdTlMRUZVVWgzRTRkblJYSGdIc09FZk5VdFpOZ2VzZzVNc1RSNkNVaFVieEhtb01oU1JEaEJ3UExHN3dJRmlr0gG0AUFVX3lxTFBxUUs0blJGbW5iQ0ViajV5M0pKeE5WSG1uQXYwRFhBV19OdnBoSjlHR0ZLZjB2Ty1HLTAzdmtCOUZKRzQwellselFUZGtuMVVVRVFCSzR0M1hTaEszVmxCTzFHSjViVDBZc2J3V3I1NmVGRUx6ajl3blZESEdtaXFDZWFuMHpRR0NCVVlfVUItSHJOelJ3eURXOHYzS3RKNUI0czZKc2RQWmNXcXhWY3U3d2lZWQ?oc=5",
-      "published_at": "2026-11-28T15:42:37Z",
-      "category": "综合",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "7ab880e560360a1b",
-      "title": "巴里克黄金公司的采购实践以“本地优先”政策为驱动。",
-      "summary": "",
-      "source": "Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVVsMXdCWVNNQUVxUTZhckVpVnZYUGNlYUljRXVWZTNla1o3ZnAzdnBDVVdUUlJXRXF5aTUzT1c0QnBLaFdVX29MRVZxbEQ3cmxmYUw0b2JkQkJvaWRBa1hpSWQyNnluTmlwelVBM0drUW1IZlZzOTZYb1ViNUZEcWhGcGFsWS1NbkVzb1BvWVd0Z1R2b1NMUDA5aXN2MjZaS3FV0gGrAUFVX3lxTE9ORlNzbzFJdG9ZaDVKRXhkVlByWURaMzJ5aXhscmw0bW03Q2psSF95aWtBRmQyNW1UZFlIcWNwSUI2QlQ3N05EaEhVR24zcG1Qc25rOW43TDdHSXZVeWVLSUZaTUM3M2FpWlRQaEVsaEV1bUpNYXU5NFQzeE40QV90dmo3UUZRY1hNajFTOHU2UHoxZlZTOG5Pb20wZGtDdHQ4N21vcVdPRDBJVQ?oc=5",
-      "published_at": "2026-11-28T15:31:01Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "8c7f20fe5e41d10d",
-      "title": "Pensana Rare Earths公司计划建立稀土加工厂",
-      "summary": "",
-      "source": "Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWtqN3ZUclAxTGFxeWU3S1VtV1ZkU2liZExPWlZIME5KclptTXdpekp0TFdtVVh0VkpPNTBsNG16Ym5aQXNNdnhqRFR6d0tnX1FMVWVlR2tOc29ZTGNKUUhPX1FTOVNuTXptT0oxZFhkS1JvMnJQcTZxR2RJaU5XbFNxazJMSFo4a1ZqRXdlUThoVFVOZUVqejZfR0o1SFJrbm9HTUxmSVRjVmtLT1lfZTFaeG9jUndBdnFwVlZMVHpwZ9IBygFBVV95cUxNM2ZIdzMtS1dDNzRKTmRHMnpPZFYwQ0d4UDlCQWFTVjJxOUpIS19hd29tYldWS09PZjktTlIyM3cwODc3Q05tZktpM1pzTEhPMUZCU3J0YnpQa1JTUW5ZMzBJOEc3cndMN1dhSnMtN19CQnk4aVEwZjlIWmgyLW56U1JyUjJ4WmRjS1plVXlYeDlUVGpiQ25lWWx2WlJpMktRWHNkS0RkWTB4YV9xVUFXMkQybzFLTjh0NGZDc0kzbDBrbDJ1Y2ZzZUlB?oc=5",
-      "published_at": "2026-11-28T16:10:35Z",
-      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     }
