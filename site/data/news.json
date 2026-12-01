@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:49:01Z",
+  "generated_at": "2026-12-01T14:23:01Z",
   "articles": [
     {
       "id": "28cb3673ed533d06",
@@ -25,6 +25,39 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "a0363dee3cd43904",
+      "title": "中国企业全球化的下一站：从世界工厂到世界股东-证券之星",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxdFBEdlR1cEcwaTJSYjJsakNkUlJmbWJId0VkOTQ1S2k3cU54WXp2eGU5RDR3eGZJZXp2aXU4SGx3NG5QVFpoT0tpTkNqNExodFlHcktweEtucFJjMkE?oc=5",
+      "published_at": "2026-12-01T11:24:44Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "988b8b7950ee1e6a",
+      "title": "江苏北人：11月30日召开业绩说明会，国联民生证券、投资者等多家机构参与",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGbmJJd0d5c29NdVRveERoVUp2Skh3MVNuX0dHNFEwTE45VzZoSTNJeUw3bEpzTWFFeFlOY05ncm95NzdPZGxMZnRBeEw3ajE4dkprMlhEVzNWbl96d0FiTQ?oc=5",
+      "published_at": "2026-12-01T13:03:10Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "fe2b6f79819e1805",
+      "title": "比利时前首相答21：欧洲欢迎中企投资，应设法展现开放态度",
+      "summary": "",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2pLMk9icXUyUGlvY3p4NnJ5bUFZbHFPbUwtU1FOLWNvcHdSN05TSkdEeDZxWWlySV9hNWZ2dlNaczdDaVRvcU55LUJKWF9acE80QnFRMU5RbFhUcW93RWJXNC1EcFZvRUs1Sy1pZWRTN1JrZEJTb2xlUmpVWHdKd3dYaWdpOWlvNkxPUWVmZw?oc=5",
+      "published_at": "2026-12-01T11:30:00Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "0197f92d186fcc15",
       "title": "前海观察｜当全球企业共享中国供应链，出海企业靠什么拿下“客场”？",
       "summary": "",
@@ -43,6 +76,39 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ybXlWWFZWSWN2NXlxV3ZjWUNOQWRENlUtaFRYMDJfRmYwN1RiY1Exdk96SUVLeEdkOGNQVjFqN3lxVTJuMWhJV0FGSWFuT04xR3IyUHpuMUNiaGI2TFdPcHhpSHZKMUFYX2N5M1VMU1Z0Zw?oc=5",
       "published_at": "2026-12-01T07:30:01Z",
       "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "f3095ee843c499e9",
+      "title": "关键矿产日报：西芒杜铁矿首发欧洲，MMG收购巴西镍业务延期",
+      "summary": "",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05pd1lOT2ZEUVhOdkpJQl8waGJxbmhTZVVYMXdwb1o0NEM5bFNHdEhtemFRcktwZWJrNllfNEN2T1Rmb1JnZEQ5ODNDWi1MaHg3eEFvUFYteWdYdXd2SjhBZDJzVEZtMHVfOVFQbnhaOUI0Y3hEdlVmWnlOenpfWGlGYmZXR09xS3c?oc=5",
+      "published_at": "2026-12-01T10:39:31Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "6965db23e812e6b9",
+      "title": "从电池安全到资源安全，王传福为何始终坚持磷酸铁锂？",
+      "summary": "",
+      "source": "爱咖号",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPcVFBQ2FralMxdXhPMGtsWEp2N0Zzb3ZTUXhVamp2TndEWWY4ck91ZnB6SUhkVm9WY3pqdkpJODJjUFFUQ3VwXzJ1cnFfU0ZfYXZ1T2VNUlY?oc=5",
+      "published_at": "2026-12-01T10:21:26Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "41b5eb478cf8f7af",
+      "title": "深化AI外贸垂类应用 焦点科技推出外贸企业专属AI工作台",
+      "summary": "",
+      "source": "中华网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PbV9aOXp0MFlzcEh3QWdjQ0wxMGJfY3FzQmhTbnEwZnBGeHFEV3hRcXlNUlpYVlZTOU03OThaREpFdnJmbko2bUZBbkZSUVB1enlVRXZrQ0xZTkxlUWh0XzhuZlJHeDN5YTRjajZB?oc=5",
+      "published_at": "2026-12-01T08:14:14Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -80,6 +146,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "da809450c254bdfd",
+      "title": "比亚迪战略分析：全面停售燃油车押注纯电|比亚迪|方程豹|仰望|腾势|天神之眼|闪充|新能源_新浪新闻",
+      "summary": "",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qNHE4azVYVER0d0lrUzVlYVpic1BwLUhoMGN1NWFQaWMwamdqdVh0Ym9UX0M4c0hvVWJFdDFzS05DZ25URFpLNEd1dzRiWWtNUmQtYmV5NU0tczhDM2JPemVIMA?oc=5",
+      "published_at": "2026-12-01T08:53:00Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "a15907bed41b9273",
       "title": "歐盟籲與美協商對華半導體設備出口管制",
       "summary": "",
@@ -98,6 +175,28 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDSjh2TW93SVNiTEJpRmF1dmdPZ3g1RzlrTWJRbjN2UXRrN0hodmkxQV9udFNoVU5ZVy1wM0t6TUYycUNuQzhhTUp4M09XZllSV0FTTUxRYU5jMHUtejB2d1FQMEg?oc=5",
       "published_at": "2026-12-01T08:38:46Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "35398de4954c5e79",
+      "title": "韩国11月出口额达1216.4亿美元创新高，半导体占比首超50%",
+      "summary": "",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSUdnb2JiLTdSWk5wQi1qa09vTE10cXl0NG9adTlBejByVkprMDdQcmZaQW43MkdJRTVMZkxiZEl5WWc2bEZfU01wM05WOUItZGRXM19aUEtaYktydkRtdVlRby1TZ3RVLW9oeFpGSFRkcGVtQmhaYzRicER4U3VSLWx3R0Npd3VwT3hVQnNPV28tcTdGdDk4RTVfTTc0V1BiT3ZXRDNMRWtpUXdmdDJIM2FXV1dkZjdKWnFPLWdGMlU1cjNpdWxSejU5RFAyME5kNDN2SjM2UDE4T0lORktrZnVR?oc=5",
+      "published_at": "2026-12-01T08:36:47Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "db31579332d43b0a",
+      "title": "听证会前一天……英伟达（NVIDIA）：“追踪出口芯片位置”",
+      "summary": "",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iMjBjMzhpYnlyT0hBWXB0U3ZfX2w2UmdhQ2s3MkxvV004N0w4SjNTUzd1YTVFR2duRHh3VzVUOWJMTmlhaF9KczdmWQ?oc=5",
+      "published_at": "2026-12-01T08:21:56Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -190,6 +289,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "c9950d74e22ffa47",
+      "title": "晓莺说 | 整车产能出去了 供应链跟得上吗？",
+      "summary": "",
+      "source": "盖世汽车",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWZHlkQUtkcFdvZjRfSS12NEI3MHZxdlFRcTN6VHJVSTBkcWxZLVZhZnM0aUNaZnJmSVl3d05UcTNMSXN2clBCdkxRM3Y2YXhm?oc=5",
+      "published_at": "2026-12-01T03:24:21Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "b232deb3c4f9c0f5",
       "title": "沙特本地化\"组合技\"：工业基金\"加码\"供应商融资，强制清单锁定国产产品",
       "summary": "",
@@ -252,6 +362,17 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aVFLQVZOV3FwaV8xMW90R1VkNW01bVZpb2FNOHJza2lha09qRWJ3b3BsbUVOZldRUldWa1J2eG0xVTZFdUtKQml1cldHanNxcFJfdG90RUE?oc=5",
       "published_at": "2026-12-01T03:51:00Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "1a2d53f62acdcf2b",
+      "title": "一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难",
+      "summary": "",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Sk9VRDB2dUtTWXVqVGJXb2ttRjVsWG1YeG9jYjdyTV9Da0U1RHZQTVEzbkpSRFFNY1lnVzRoQWs3ektJdWp4a3otVm5JZXVYdmc4eHA5NXBfcHB2eE5Sa3ctVXEwemtfQnZN?oc=5",
+      "published_at": "2026-12-01T03:39:15Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -399,6 +520,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "2f46299245184da2",
+      "title": "欧盟向美国表达对《多边协调硬件技术管制法案》的担忧：“盟友间出口管制应协商，不应强迫”",
+      "summary": "",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oRlpLcDVoaVkyVk1xMGZkMjlybFZjRFlEb0p3MHFvbDlybmVsc3NOa0o0UkVSenhzMGZ6b05DdUpQRTcwUURWOUNQeVlpWDBlWHZnU0lSSHJfVmdWYjItdTd2MWg?oc=5",
+      "published_at": "2026-11-30T21:34:50Z",
+      "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "400c5f596a5edfb8",
       "title": "欧盟向美国表达对《多边协调硬件技术管制法案》的担忧：“盟国间出口管制不应强行推行”",
       "summary": "",
@@ -443,6 +575,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "9b84badad3c9569b",
+      "title": "锚定“白色石油”价格支点 一份锂积蓄新能源产业发展势能",
+      "summary": "",
+      "source": "哈富证券",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45U29VdW1CUWhJaER1bGEzRUNtODk2VW5zSmE1aE4tTkZpMF92S2Q4NWQxX1VXRHJiVzFobktTcGU5VjBmLTREQWYwZERyVUpkNjhUX1M5U2xNYUlsQk1weTU5MUVXRkRQNl9HRw?oc=5",
+      "published_at": "2026-11-30T22:07:36Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "6394628977909516",
       "title": "11月中国制造业PMI仍处收缩区间，分析称经济面临结构性困境",
       "summary": "",
@@ -461,6 +604,17 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnNVOGxpR3N1WkVaOVdtQkl3cGtTNFZfbWVoUjFyeVlIWlV2cTY0TlFhVEhDSmUwYVlJWVViMFAyMWl6bE1NMEdCLW1xM3RXQW54UURhWnBWanNKMUxKRWVUXzB3eWQzRTY1N2dkS1F1VFBHYlM0REczMTNkeFhUYzBEODByd3hiQVNnLTl6eEZEd0dlalFuVg?oc=5",
       "published_at": "2026-11-30T20:29:46Z",
       "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "28dd731a85354a0e",
+      "title": "中集环科（301559.SZ）新增一起对外投资，被投资公司为毕普帕罗洛江苏工程技术有限公司_公司新闻_财经",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NOHppSmUzMVV4MWZ6eDAwSWU2Umphdzlpc28zdHB1TVpUaXRZU0hKTkFHSzgtMF9zdlQzc1Y3cnVwTHNMVUgxd0VkZXdfaXh2U1NWS3E2SXQ5aG9uQXdvYg?oc=5",
+      "published_at": "2026-11-30T19:59:11Z",
+      "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -513,7 +667,7 @@
       "title": "瑞银证券总经理徐宾：中国资产对海外投资者有三大吸引力",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmFNdVIzZ2s4cmJVWHdmbmxqTmd5VGxUUVN4TW9HZ29vN01WbVViV0p4bGllUXZOMklGWGxLc1lzUTlSRDl0Vk8tSmxLbVZwNTQ3aHBtZi1Ga3cwYUtNRnIybHZKWTV2Y0tlUFVSUmhSSVVPLXhUWEloVHc5SXNzU1YzZ0pTNlFPOWJUMw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuN1FXbVNPMTRTZWZQMkxVclVnVXhYb0hEaE5sWFV2aEw1LTVUbVNxTHpzcjFueFZ5OV9xUGlMSmhvSVltWEF6T0JwWDhTeTRXcl90SmtR?oc=5",
       "published_at": "2026-11-30T13:43:58Z",
       "category": "产能布局",
       "language": "中文",
@@ -546,7 +700,7 @@
       "title": "郁州海运越南线海铁联运首发",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDhzUlNUNDNnYjdBXzA5VmRmeFFHeFNNa2NsaGhDYTJKRng0ZDVqdFVXZmZfajJfR3B5dGF4MV9RTWpibTl5UFJLdU5RZEVVVzJnMjA3ZmVUcmhTSlhZczlVUzRRTXRmZFdITU5GYm12WWFGU1h1a2VFeFpxdzNwTTV6SEJLRFVKUktrUw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzY0JmZjhYbmI1T2hBdl9DS1E2OE1ScWVQTXdJSXprQm9nV1dQS2Etc0c3dDNGaTV0c1QzNENuM2R4aUcyVFdrdC16U2huVE1HRTh1ekxR?oc=5",
       "published_at": "2026-11-30T11:55:19Z",
       "category": "物流风险",
       "language": "中文",
@@ -560,6 +714,17 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkZyVkpYRTB2Wk81NTU0SnR1eTVaa0NTODIxb1F4NkR6WkQ2R1c2LWtjUFNjUERfX2hmTU44TEFxanRsUm5zY0tIcWhlWmNBbkVldmVsOGgxOVJReHJBcnNXRVRLbXJPR2dudllja2NxWXQxQTQ5MTN2OFVKQWNuLTk3V1BpRV81Q3J6MXVB?oc=5",
       "published_at": "2026-11-30T13:32:54Z",
       "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "5b7611bfee9a0c09",
+      "title": "科创板晚报｜源杰科技拟投建12亿元光电半导体项目 华锐精密拟购买明和通达100%股权",
+      "summary": "",
+      "source": "手机网易网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSlFvd0thd21YX0JETVJzQXppbmJOQ1JPTk1ZT3hHX2hINDNmaHdKcVh6bDBRS1hCVEtwdnh6NkNHSjQtLUZKTUdLNlNNUm9CdEExbHJUa0pnbEVSRlM0TVZB?oc=5",
+      "published_at": "2026-11-30T13:16:07Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -623,7 +788,7 @@
       "title": "贸促会：关税措施对经贸摩擦的影响降至2025年1月以来新低",
       "summary": "",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHhDTWQ3aUxZaEh3ZmFabWZUMUpaR0h4eXhGeVhJWWdaS2laMWdoa1FHdVgzblNLdzFWbS1qN1l3d1FuYVA2ZHRZRDlqMjNOQk1OVFB1Tk1WbVRmNFpqTDRMTURKMWQxMjJEUWc4WEVucUFrU1I4Zzh6bTVkY0NOcHRMR3Y5NVVi?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yc1F4bUhkVHRuSW5oem1vWmg1MzVqdUFxQmpRVEdzT1NpR2VmS1Q2TlRhY1JVNWNoNk5HaXQ2SmdacTJRRlZsZm5tLVJCLWd2Mmc?oc=5",
       "published_at": "2026-11-30T09:59:00Z",
       "category": "贸易政策",
       "language": "中文",
@@ -703,6 +868,17 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmwzc09wSTZhSElIM1ZFdGlYOE9maFlDLUpkVzI1QmpaOXo1MllmZEJYWEJWdzluYXk1R1NCaGF6SmJvUHpoY2RUcFZ2a3VqTjFoLXVkTmJFM0lGNm1neWpobFprX21Ja3BIbTZFRW52S2Q4VnNUZ2lUelJWckxhQXl5UmVzZWlwWGdEM0R3?oc=5",
       "published_at": "2026-11-30T09:00:32Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "1e3d814fdf6def5f",
+      "title": "中国插混汽车前10月出口177万辆 同比增长122% 在巴西等市场与日系混动竞争",
+      "summary": "",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNFpzT2tSY1d0cGY1SDdLUG82WldOek5Wb1laQ1JYTFRodzFueTQwVUV5Y0ZacWpBblZvQ3VDc2s5U29nWm13aDliQmhib2RaM1B3WnZIV3BBMDh6VzMw?oc=5",
+      "published_at": "2026-11-30T10:39:33Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -901,6 +1077,17 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZWZaN00xemhxdjd4X09FcW9EUFhCSVpTbWhEdTJoQ2FoR2NvNmZMekVIRkhEaE8xNnZ1cHBWdzM4UVBBRm5QcGZkd0p5c0lzeG8zUm4xMHA?oc=5",
       "published_at": "2026-11-30T06:25:00Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "7e7f80653bfc367e",
+      "title": "印度光伏誓要追上中国：然后新工厂还没建完，中国又变姿势了？",
+      "summary": "",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YaklDbGtvUEhMQkE4Vm9ta2xmVHJJb1hZTzhCN1hmUlZodmJQZFRHdWNvcHdXSTRQbm04NTlERE1TMmhYaGd6U0tnT1BHeXhTUkhrTHBR?oc=5",
+      "published_at": "2026-11-30T05:36:19Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -1208,6 +1395,17 @@
       "source": "아시아경제",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0QzhYU1JJRW02NGF2cnd1SlpuWXBOdjhsWi1PNnhOWUNuUEVrS0FjNG5DVXg4QjV3QVNDVXp6cXVFWmdUcy1MdTFZZmlCNEhDUmxNODNUcVBISnFJX1JmNF85Y0g?oc=5",
       "published_at": "2026-11-29T23:41:00Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "ca4f531d2d6fe9a6",
+      "title": "独家 | 看准马工业基础与全产业链雄心 孟博文：法马合作霹州设稀土分离厂 - 国内 - 即时国内",
+      "summary": "",
+      "source": "Sin Chew Daily",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwMGx5Q2RaNEhwcDVxY20zelhERGR0YkozVGd0c1RXNUY5eTN0NEZWLUY3dEJMSFN6ZVFLS1BLMUU3cXI1NFZlTzVUdEY5MHNxVlRhSDlWVHBralBqOGFaTGNRT3UyQQ?oc=5",
+      "published_at": "2026-11-29T23:30:28Z",
       "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
@@ -1576,10 +1774,10 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "0f7e07ee3738ebf6",
+      "id": "cf4e0882adf13da4",
       "title": "苏伊士航线回归反致欧洲港口拥堵 | 航运界",
       "summary": "",
-      "source": "Sohu",
+      "source": "手机搜狐网",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wcHpxOXZ2TlNmX0dVbkFuTW8zM2pDdkJzX0NDenZ3YlJFZTg4YjdxeHptRXZrd0RSeHFrLTl0ZEYwTkhGVExHWVlYWERONkkzamE4eHBR?oc=5",
       "published_at": "2026-11-29T03:54:22Z",
       "category": "物流风险",
@@ -1781,204 +1979,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWtqN3ZUclAxTGFxeWU3S1VtV1ZkU2liZExPWlZIME5KclptTXdpekp0TFdtVVh0VkpPNTBsNG16Ym5aQXNNdnhqRFR6d0tnX1FMVWVlR2tOc29ZTGNKUUhPX1FTOVNuTXptT0oxZFhkS1JvMnJQcTZxR2RJaU5XbFNxazJMSFo4a1ZqRXdlUThoVFVOZUVqejZfR0o1SFJrbm9HTUxmSVRjVmtLT1lfZTFaeG9jUndBdnFwVlZMVHpwZ9IBygFBVV95cUxNM2ZIdzMtS1dDNzRKTmRHMnpPZFYwQ0d4UDlCQWFTVjJxOUpIS19hd29tYldWS09PZjktTlIyM3cwODc3Q05tZktpM1pzTEhPMUZCU3J0YnpQa1JTUW5ZMzBJOEc3cndMN1dhSnMtN19CQnk4aVEwZjlIWmgyLW56U1JyUjJ4WmRjS1plVXlYeDlUVGpiQ25lWWx2WlJpMktRWHNkS0RkWTB4YV9xVUFXMkQybzFLTjh0NGZDc0kzbDBrbDJ1Y2ZzZUlB?oc=5",
       "published_at": "2026-11-28T16:10:35Z",
       "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "0781497f10ceadb7",
-      "title": "比亚迪电池产能告急，新车型交付全看西安工厂",
-      "summary": "",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aQzNOMHJ2b1RXamphdHduT0xvcy1waGt0S1VYSXp0Z3Fja01DTVl2MEZNbkZ2MTRIMU9kbFpCZUN0d1hNbjl1cWZRUWlMMEpha3dMQkZWLWg2NEdXZEE?oc=5",
-      "published_at": "2026-11-28T16:01:14Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "955eb27851348609",
-      "title": "理想摊牌！宁德时代彻底退出电池供应名单",
-      "summary": "",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4azN3eTF5V2FWN2RMd3MxSm03TzQyMHEwUG5YMkpIdjdaMWNISTMwSnN4MHVvTWhQUGN3TGtJQmc3VXJ5TS1Wc3paWWZ1VkJCY2ktWm1uc1VrWVZfa3c?oc=5",
-      "published_at": "2026-11-28T15:48:39Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "c6290140c2f2646f",
-      "title": "丰田章男的孤独豪赌，中国供应链救日系却掏空日本国运",
-      "summary": "",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nazRBRlpJdDJJSGd4Wi00dlc3N0pjOWtpeTk2VlJVb1QxdmdqbXhhcWs5UE1ocjZzZkdfQnVYeTVqWHFGMlV4Uzh4MGhvbnB4eGJrLWR0Q3VDNWxyY1E?oc=5",
-      "published_at": "2026-11-28T13:24:27Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "4f1df27c281e5807",
-      "title": "合资战略升级 日韩合资车企借中国供应链反哺全球|直击2026广州车展",
-      "summary": "",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTnMzNU1Pd0xNdzlTZ29XVFFhMGRudGQ5SjJoYXFTOWhCRENBMV8taktqU0tZMC1SNEVMQ3BzREVoOWlmTFVyZw?oc=5",
-      "published_at": "2026-11-28T12:55:00Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "786acc47e53d0db4",
-      "title": "深圳首趟集拼跨境电商海铁联运班列开行",
-      "summary": "",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FMWRRQkZMRXJwY0FkdndKUHZpODZPR1EtV2tUeWlmOEN6SU45RHQtSTVoRks2OThSUmlUamtRTGtpMjJ2TjdMY1AwaXhxUlBFeUE?oc=5",
-      "published_at": "2026-11-28T13:40:08Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "aee20a2d2d755122",
-      "title": "中国快消品行业遭遇第三次价格冲击，新零售供应链正重构商品价格与渠道利润",
-      "summary": "",
-      "source": "虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44N21JRjdNRy0wZFpTYkF1cDJfX25mazE0M1RTeTNPdVpMeWxpSEFDX1B1NXQyaGNaTXF4cF93X3BKQ3FIeDZEZl9FQnhod2dsMmZjRQ?oc=5",
-      "published_at": "2026-11-28T10:11:39Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "9c2c186ec4d247b4",
-      "title": "从电池安全到资源安全，王传福为何始终坚持磷酸铁锂？",
-      "summary": "",
-      "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmdHN2JNZWdRbzF0Y3ZJZTJuTFJ2VGRaWnlhcDctSDRPdkJLT1ZjRHdiY0F3U0RrUjY4cmIzdHNGR0FWMl82Ylc1aWVqQ2ljMWJab3VYZEdBOU12cmZSYzdVZV9TQVFsUmJQY19FU1ppOHRkeDc3bjBZamtSNHBLNlJBaw?oc=5",
-      "published_at": "2026-11-28T11:36:31Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "72725f0a1e6d9d41",
-      "title": "美拟加征关税影响利润 苏进权：企业应重估订单",
-      "summary": "",
-      "source": "China Press",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOUkJJSURxZnV3b0NrVEFYM2g5dDVSUkZOT3Q0OVdHQkxibGpWVFhYbU5hLTBwUnNsN0lWaDVnd3FJclFlbmtjVmZkaVM2bkQxMEIzUXlIaWhLcmpqeVhWeV9xakZwZEdRLUZfc0NSWk14VjRITjM1WEI2TVBDSUNVS0FPRC1WVGpZQWpVNTZBeHczeWRHVHJzS0g3aHZ1dG1UbUd1VWFNejFuYmtqTER3QmNkZ2tWd3pSWG05MmN2VjJCTmRLVS1wVlFnUGhjbEp6VlRBbFNFWkhuOUY5bUdmNVZHZkY2dzR5aXE2UzIyVnQ1c0lLRW1Nb2pPbmlEdzducVI4SjZWNXV3MHQxZUo4My1wbGQyU3BKdFJVS3FKSDVmYVBpcVV2S00xd3o3RV9ZdGdYblhZd3BGQmFwbjRLQjBiVXY1Z29STXhUeU43OA?oc=5",
-      "published_at": "2026-11-28T07:40:32Z",
-      "category": "贸易政策",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "9a49381d6e6aa5ec",
-      "title": "中国华贸物流开通张家港至欧洲及北非散杂货运输专线",
-      "summary": "",
-      "source": "维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYUNyelk1QV9iMjdicXJhWkpfWHZLWWgtTDJtcGVtd3FwV1BaVkxVM3dKOHV3cUZ1UGIwMTJDeDJyNURRN19oZWltZGdSa2QzRy1zMHI4Vko?oc=5",
-      "published_at": "2026-11-28T08:29:00Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "bf65e35b5f59b254",
-      "title": "中信集团再添2家领航级智能工厂，总数居全国企业首位",
-      "summary": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RYXdyeS1PZk9CZ2NzMDdjX3dhOUxEazR6aDdhc01FVEkxV2VxNFdIbEViblpsMlF5WjVmRjNpalN3WXpuX25PZjREN2p4QkdtbVZyREQ2dkYxU1lHYUJMNUxrVDhRN0UzT1V5eXNYQTlsUmYtOXZwaQ?oc=5",
-      "published_at": "2026-11-28T08:08:01Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "8b479f7528c64195",
-      "title": "累计到发货16万吨、8396标箱！正式开通运营一周年，张家港北站货场跑出货运“加速度”",
-      "summary": "",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IejV6RlkxX1E5aHNKd19sbG9UTks2M2VTNjhpQWhCR3laSUV4UVZRX3habnhrNTVCVE80UmNWd0kyWm9va1BqVnRVZHE?oc=5",
-      "published_at": "2026-11-28T09:48:38Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "e70f9a5d46da1a22",
-      "title": "印度安得拉邦规划两条机场港口保税货运通道",
-      "summary": "",
-      "source": "维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dkR0eDJmSXYwNlZoUF9USGg2b3JxQXhBNGM2ekt5TWhuajNBVXZ5WGNzei1idnVQTk5aMFlkRmdrZG41cDBPdmIyaDJTVHRWb0RKazBHX2I?oc=5",
-      "published_at": "2026-11-28T09:35:00Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "4ab9eefe2beb5570",
-      "title": "同奈市朝着建设现代、智慧物流中心的目标迈进",
-      "summary": "",
-      "source": "越南人民报网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2MWk2eUhVQWJmaGpvMC1WUzlFcDFMR1NUaDc1VnJ4V2ZjaS1iRjhyNFd0dk0wMmdXcENXcExVdUtMekh1d25IRDNyRjBDTUp0RUc4S2JEOXY?oc=5",
-      "published_at": "2026-11-28T07:20:13Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "e6441f6c1d69cc0e",
-      "title": "美国关税未定 出口商恐先遭压价 苏进权促企业提前算清订单账 | e南洋",
-      "summary": "",
-      "source": "e南洋",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nVUJJa2FzY1o4Ykx0VDZxVERwYXUyaTFnUjJmcXZLbkl6OUpDQlpfS3RSbWRiSC1QUXEycEUzZXpmSHlqU1VONEZHSjNTeko0TEY2eVB0dWhPekZOUHBUQzR4TQ?oc=5",
-      "published_at": "2026-11-28T05:19:24Z",
-      "category": "贸易政策",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "a7fe0726d8167737",
-      "title": "2026联合国及国际公共采购说明会在深圳举行，大湾区服务中心正式启动",
-      "summary": "",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43YnMtazFnSUU5c2FvQXlHZkYxc0VPNm1wQmdqOEhYSVVoWjFhVmowbmNta29oYUJ0S2R5RTFFSm1ON3ZzYVpPOXdwZkY?oc=5",
-      "published_at": "2026-11-28T06:41:57Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "4261da65088d3def",
-      "title": "解码浙江丨浙江投资“换挡” 制造业占比逆势冲上30.3%",
-      "summary": "",
-      "source": "杭州新闻",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqcnNKYndVUEN1ZElYVXA4NzQ5aGxrRDFWRUw2SnR1ZmQ3bVhuNUJSSTlZN2RQSEpSTmEzRmlkeWlMQWgxQ2hXTmdyTkc0VHYxZnhvQm9Gc0JJcFZtTGNHWkdyNkItMTdnM25rWlctbkllMHBSX0paYVNrTU5sQW8?oc=5",
-      "published_at": "2026-11-28T08:19:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "accd637206a36523",
-      "title": "从光伏板到塑料瓶：海外采购商在苏州寻找循环经济新方案",
-      "summary": "",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3JkZzd3SnFjMllENGROQzdHVlZLdUcwbmlVd3E2eEJWQzAwb1Y3aU5NSHFtSFE5clFtV1ZYc3NHcGhTMlpMLURzTF9HZTBTcWF5YmdFZlBURnpxdXo0THktaVNXRGswbXpFdFJPZDdZSVplX1dkX2toX0Z0WUh0cFVCX3hfQ0ZU?oc=5",
-      "published_at": "2026-11-28T04:52:50Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "c9950d74e22ffa47",
-      "title": "晓莺说 | 整车产能出去了 供应链跟得上吗？",
-      "summary": "",
-      "source": "盖世汽车",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWZHlkQUtkcFdvZjRfSS12NEI3MHZxdlFRcTN6VHJVSTBkcWxZLVZhZnM0aUNaZnJmSVl3d05UcTNMSXN2clBCdkxRM3Y2YXhm?oc=5",
-      "published_at": "2026-11-28T06:11:18Z",
-      "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
     }
