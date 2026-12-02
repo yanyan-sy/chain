@@ -1,7 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:30:45Z",
+  "generated_at": "2026-12-02T18:05:36Z",
   "articles": [
+    {
+      "id": "db028f53e740c733",
+      "title": "2026家居年终策划｜从港口发货到海外建厂 家居出海开启本土化运营",
+      "summary": "",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHBZUFpsczN0MVhxWlNqVnFlRV9DeVhjRWh6UDJkZ3ZGV1A3X2NkUy1lU1p6aXlYSEFUWWk1SHJ1YTNoQXU0SDZpdTY2N2JRdkdVVG9iYjJBSmV4NjRnUGlrS2pSd1B2WUpNZGhic25YUWluUWFZUFhDWXRmR0ljWU5hLTdwSHhmLWpKUg?oc=5",
+      "published_at": "2026-12-02T15:08:00Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
     {
       "id": "f9431c971c981319",
       "title": "关税与供应链本土化推高成本，北美电池组价格涨幅全球最大",
@@ -36,6 +47,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "cd49e5addcc6290c",
+      "title": "马来西亚前政要：中国产业链的稳定性，是全球自由贸易的“定海神针”",
+      "summary": "",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tREFLdXd2bVY1aWV2ZlhBQXVwdUV2anU3anU4b25fZ3A4SWVJOF9ZNlZaTzhyRGFuVU9oUXAtcElOeEtvT2ZhR0d3bnluMGdJVWc?oc=5",
+      "published_at": "2026-12-02T14:12:11Z",
+      "category": "综合",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "d8b7df3913c6e428",
       "title": "从“长个子”到“练肌肉”，“中国动力电池之都”如何强链补链？丨省情研究所·“链”上园区",
       "summary": "",
@@ -64,6 +86,17 @@
       "source": "Sohu",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDdyVms0SGw1QU50WVA3V2NTUUVrWXFxRDZZT1otMzJWWjlIeGREa1hTN3VvcnUxLXZraHlfNWFTV05Lemx2LWNiejZkYU9WU3NidmtZbGQtMXctWXJEUjdRNTNnOV9hTGlGOW54alJFeXJvVWFMaDhIVEhNTFM0QV9LZ1NWYmV6?oc=5",
       "published_at": "2026-12-02T11:53:32Z",
+      "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "c0be4f6f07965f79",
+      "title": "沙特港务总局在吉达伊斯兰港新增“IRC2”航运服务",
+      "summary": "",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqSVhDVi1od3FJeTFlM3lMUXBFbVdVYzdCR2VDblhBQlA4Rldxd2gwSi1aWlg2YXc0OXlYNS02dGd2ZkpkYnFFQ2ZR?oc=5",
+      "published_at": "2026-12-02T13:19:32Z",
       "category": "物流风险",
       "language": "中文",
       "origin": "RSS自动聚合"
@@ -102,6 +135,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "ecbb2ae0c07583cf",
+      "title": "关税大作战！——关税叠加：管理多种关税并降低进口成本",
+      "summary": "",
+      "source": "Foley & Lardner LLP",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcG5tRy1uQnEtaW1ITWZHTENaTHdHdm5WMEhhcnhUZGo2WkltMkhiOU1CemtfcVlhb0JEOFFnb1NkczhhbVRNX0drZ0JMRHB5eWpFcWFmdDBwemgxSW1vUl8wNzZXYVFVb2pxbHRITWVRc19qSjB2RDBJcW9qZV9Vb25qTXpDT2hMMmhrNmVvbkR4RWNyVTRZMzRMY2ZWS3dHa3dySTN3WWM4VEd5WlN1Yi04Smc2QVhPaGhuUWIzclViZlVId1Z0VEVRbWVISVZFVDAwVEhVZGNuZw?oc=5",
+      "published_at": "2026-12-02T09:31:23Z",
+      "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "bad4700157b664fa",
       "title": "鑫顺源国际物流：复杂展品（带电/超大件/危险品）跨境运输解决方案",
       "summary": "",
@@ -109,6 +153,17 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBUzB0aTgxaGw1bzU5elBtdkpJdkhZUG5nY2VHQVc1TklZaFhiZkV4VnNnaXF1ZU5mUDd2V3FfU3dCeGZlX1gwR0lhMW8?oc=5",
       "published_at": "2026-12-02T09:26:57Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "8fe0b4ccc9e86a20",
+      "title": "东南亚AI算力棋局：从消费电子、PCB到半导体、光模块，中国龙头如何落子？| 智库",
+      "summary": "",
+      "source": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDYzNBNm55RUcyQlpnSjRtYjhfVm5McjdIV0xPdWNCTmluLUhEWkttdGxWTXNtemM1Y016S3pZbzRjVy1iX1lneE16SktranF4U2I1am80VUhmQ2JZ?oc=5",
+      "published_at": "2026-12-02T11:03:11Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -146,6 +201,17 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "7fbcef851feb53a4",
+      "title": "英格兰国家医疗服务体系寻求供应商参与下一代数据平台规划；Palantir仍可竞标",
+      "summary": "",
+      "source": "Mezha.net",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEZiTnF6Ni1wOGtQN05kd29iSVJZUVlyM2ZUZ2xFTlZsa0s5RHlVMmlyLXo1ZVNPVVdOTmlMNWpRdjh4N0lKMF9KNVV1MnRHZFNCaE1DTVZySHB6amt4ZnlXRlVtemRQb3ByZzgySWg4N1kxV25wSDgtNWdZR25KOEdGQ1VMaVdlZEtFS3c1QzdxaEh3LS1aYjh3?oc=5",
+      "published_at": "2026-12-02T08:37:00Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "c7ab4a1f6a3c9dae",
       "title": "588Ah电池GWh级交付！楚能新能源携手特变电工全球供货",
       "summary": "",
@@ -175,6 +241,17 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0NSS3RKUERxMGxjZURMZ2F0dUMyTTNlYTZyQzhyZk9Pa05uSkZUbjZtdWdXMTNlTlg0MHhRWUlqR2lDaHRscXFlQzFIZUlhQjF5WjZrQjJsd2NaNUJkdTZDaVY5MXNLbEgyNnVtNTZuQ2U0bDBwdXpleExXZjNJUklQWkVIY0RpUmo0RQ?oc=5",
       "published_at": "2026-12-02T07:53:23Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "cb842b298caa6566",
+      "title": "马来西亚最新表态：拒绝美国扩大芯片管制！中国企业仍可投资生产",
+      "summary": "",
+      "source": "凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XQWQxZmRXQ195bXRJVVg5cUczVTVDcXVfaHhleFZjV3NUT1I5VnhWbGtNTjkxYUJGN1NoLUJobWViQ1dwZ3p1Z3ozTXo?oc=5",
+      "published_at": "2026-12-02T07:38:11Z",
+      "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -850,11 +927,11 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "f3095ee843c499e9",
+      "id": "56942d88697486ba",
       "title": "关键矿产日报：西芒杜铁矿首发欧洲，MMG收购巴西镍业务延期",
       "summary": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05pd1lOT2ZEUVhOdkpJQl8waGJxbmhTZVVYMXdwb1o0NEM5bFNHdEhtemFRcktwZWJrNllfNEN2T1Rmb1JnZEQ5ODNDWi1MaHg3eEFvUFYteWdYdXd2SjhBZDJzVEZtMHVfOVFQbnhaOUI0Y3hEdlVmWnlOenpfWGlGYmZXR09xS3c?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampmNklvRk1Cbzl3ek9iSnRyRVhiS2s4T1NVM1VOd2JsOXZ5aFlJajBMbksxT3JVUmJFb0dwWUhyMmN4Y2I2NjY4d1pHM1pkNlBfZGV4VkZMb2lELW5BVXhzV09uc3pLWGx6OE40S280eUV5S0ZmU2syRWp3SVlWdkhFbmZxZmdn?oc=5",
       "published_at": "2026-12-01T10:39:31Z",
       "category": "科技原料",
       "language": "中文",
@@ -1053,17 +1130,6 @@
       "summary": "",
       "source": "Sohu",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkp5UERXQWx3YmI2b1JCNE5fQ0Y5WmFKbjBhT2otalRpa2N4WHo4Qk1DZlA4b1JNZl8yY3hUZ19zaFlmWUxrZFVOeFpXY050eUpNZUJxbVBjNkw5anI1b1NBU3VQMWF5dXVJaDhWUWZSS0k2dmoyMVk2Y2lzYUJrTjk1SElXQU5hVXRHMw?oc=5",
-      "published_at": "2026-12-01T08:00:00Z",
-      "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "c0be4f6f07965f79",
-      "title": "沙特港务总局在吉达伊斯兰港新增“IRC2”航运服务",
-      "summary": "",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqSVhDVi1od3FJeTFlM3lMUXBFbVdVYzdCR2VDblhBQlA4Rldxd2gwSi1aWlg2YXc0OXlYNS02dGd2ZkpkYnFFQ2ZR?oc=5",
       "published_at": "2026-12-01T08:00:00Z",
       "category": "物流风险",
       "language": "中文",
@@ -1363,6 +1429,17 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVBQWkVDd19kRzJhUzNRRDhac1gxb21UcWUwT0x1ay1RVXJOSHdyTVhqQ3M4QXB4NzExaXJCTjhmNVdCQnRxcEdGbTRrVGY2ZWlGZl9DRHBFZi1sNTQzNXNVRmw3ZmhrUm9XekVTWnNjc3dpMk9vQmttam5PR1RocXpQbGoxZjZxM1E?oc=5",
       "published_at": "2026-12-01T01:42:54Z",
       "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "a64df1e12699b342",
+      "title": "美国警告中国相关风险上升，新规剑指供应链",
+      "summary": "",
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzZqZXVCTWtqdzRfbnFRazFuTmdycG9BekY4Mmx6ZGdsS2pLSElhSkVRS3RqbThPS3JUTzR5a2NYdzFGRENHZ3ExWEhFTHVzZlU5R20zM1ZGa0NNZmRwNGF1S1J4eHpSOVVhamdCczBLZ3oyRzZPUHZhYjBnbi1fMEZXT2tmVVhNQm9RVmpiTFJwa2NpZTJKRWg4TXJ5a2FVVEFzdGVKeFZkTlRnakdlN2JseVliZVdleExoNF8yTlB5SWg2b0szNjRuTzVvT2Rf?oc=5",
+      "published_at": "2026-11-30T23:50:52Z",
+      "category": "贸易政策",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -1902,83 +1979,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUJtVXVobXV1WU9mcmZzZTNWRmxacmxsdUloZmVIT2g4eW90QkZvQVpISzJjalZvYnFOV0V4WlhRQlBWREtjX0RyOXlPRzhVQ2J2alplWTFuZjFuQkNqcHFvNW81NW1ESWt5REpsMmE2VmtLalJTMUpqanZqWVRVXzBOTDJvRi1NdERsV2ZB?oc=5",
       "published_at": "2026-11-30T09:43:59Z",
       "category": "物流风险",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "91a2832241110b30",
-      "title": "Sedex王澄：出海企业应把供应链ESG合规与质量管理放在同等位置",
-      "summary": "",
-      "source": "手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVh2ZUFSTUl5X1VpU3pLR0JSWU1ETmpBa2lKRi1Fb1NhSmNYOWFmSG9pZ09JdEZHQm44bFFuUENZWVBxM1JIWFJiVnp2eWl5ZlEzMFJsQS1WdVNJZkYwVkt4NnA5UUZhdmNMUHdLQVdSMmZuU1VUdm5xYVRpb0VLdE9n?oc=5",
-      "published_at": "2026-11-30T06:10:20Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "13445405462547a2",
-      "title": "爱普生苏州工厂迎建厂三十周年 2027年投产高基频晶振",
-      "summary": "",
-      "source": "www.itsdw.cn",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RUUJKR0lRTDdGUjRBZzNZby1oZ3JIekM1dFBLU0tSYlRLaVB5QXkwSDIwZVp1OXFMZll4Q0I0ZjIyWFVpVDJ6S0hYbWQ?oc=5",
-      "published_at": "2026-11-30T06:08:20Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "1c3666f2575ad4be",
-      "title": "国家铁路局等部门：到2027年储能型锂电池铁路运输通道有效打通",
-      "summary": "",
-      "source": "凤凰网科技",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kcXRlMWp4Z1YzX1BRczNHSHZiQ3E2bWhHZzVHM0ozdEdhN0IxeVdzY1dJLWYyRFk0VG9FeFEtcm5hYlhqbEtMeGx0UlI?oc=5",
-      "published_at": "2026-11-30T09:23:42Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "43b1fc44b0902637",
-      "title": "招标 | 福建720万元液冷分体式充电机框架采购招标！",
-      "summary": "",
-      "source": "国际充换电网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QU1lsRVZPOGsxOHRlVWVBZEc2RWM5UjJpT1R6SGVxSzRaR0NRa0tHVzdUWWtkMnFGVXZsWVNxVEFTQk5XSTVlREJWQm5zVTh4MUc4UmlQZ2Y?oc=5",
-      "published_at": "2026-11-30T07:38:53Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "6192a95bae4776bf",
-      "title": "从卖中国车到输出中国制造！奇瑞越南合资车厂正式投产_热点推荐",
-      "summary": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHcGdvY1h5UVFoTnBKS2FyQXpoalFnR2U0WU5xb1AyTUZCUmItYkFxWWpTdTg5UHJKM0lyUEFncU4td0VDSUNpa1E4V081R1d3ellOQm9ZS3lkYzBkTmFpUA?oc=5",
-      "published_at": "2026-11-30T07:31:58Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "f211380bd13d40de",
-      "title": "国家铁路局解读锂电池铁路运输新政",
-      "summary": "",
-      "source": "京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsQm5xUlhNRlNVdjBVUFAzWFpfUGZETVVYMVhOb0RWRlNkVUJvWXNpZ3BBSEN6dmVJakxoN0lsZDlpUVpJcU5VbFV6cEpJSmRBME45NGlyLVRXcm1vemc?oc=5",
-      "published_at": "2026-11-30T09:11:52Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "963c79c16741f17e",
-      "title": "从卖中国车到输出中国制造！奇瑞越南合资车厂正式投产",
-      "summary": "",
-      "source": "驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XWkhNcXg1ZFlQVk95czlIQWRWZWxWa0xrcjZUWUNtU2g5M3k3MkpZVU91YTh4U2tIQ0plYmdDclFUUEZFUG44aVZ1aWRIRXU1aVJHUkVkeHQ?oc=5",
-      "published_at": "2026-11-30T07:31:00Z",
-      "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
     }
