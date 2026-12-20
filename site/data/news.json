@@ -1,7 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:04:46Z",
+  "generated_at": "2026-12-20T05:07:11Z",
   "articles": [
+    {
+      "id": "d4b5517d1700c079",
+      "title": "蔚来李斌回应车企供应链难题：消除浪费就能节约成本",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TbXUyd2RIQVprODNQdVAxTEttZnJPempVdHR0U3JNNm9YUWxfeHpHR1BNc1daNnRKWUlMbERsNkY1d1diZW50a2xDRmVEdHhjZE94dkVxb2xwRk5ad2xqajF3?oc=5",
+      "published_at": "2026-12-20T02:38:54Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "1e21684212be73cd",
+      "title": "全国首列锂电池通用集装箱铁路专列从宁德陆港开行",
+      "summary": "",
+      "source": "东南网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KVTNRM21IRUY2ZjJNczI4Z3VBTzlBY2M4SDdqY2tiVVRlVVcxNEtTOWtjZjN1YkVtcEMtTlRORkhCMWszdDlwWllxN3JnUGRfLUJhMkhBQ0Rad3NyXzhOVg?oc=5",
+      "published_at": "2026-12-20T03:29:36Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "0f707f9a96d6d5a4",
+      "title": "美国电池232调查：储能产品纳入美国国家安全进口调查！",
+      "summary": "",
+      "source": "碳索储能网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nckNFSkY0c2k1cGFKSHpocGtGdDdiWUlXLWdfRU1XZ0RpQUc1eG02UC1wTUN4aWE5cm1BblNGSFd0Nm5HQ1JsQ2RuSEtUVVNla3VFd09ISEtkMDN4ajNycw?oc=5",
+      "published_at": "2026-12-20T01:55:41Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "5cb740d7ad628eb8",
+      "title": "特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普称：“我们不生产芯片",
+      "summary": "",
+      "source": "网易新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12UENZMGZNdUZsYU9UY19XN3dHQUpuMU1WdUhETkg2c0R2blBzaXlWMGNVZE1vY0FfSE1qN0ZXTC1GbGZjNWtwOC1NUmlhekl4YlJvV0lrM2YtSnYwNW5TU0hGNDRQVW41Y3F2dXdkNjBrN0lLT1UtQw?oc=5",
+      "published_at": "2026-12-19T23:03:31Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
     {
       "id": "c8163392f7ddcefb",
       "title": "特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普称",
@@ -14,13 +58,24 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "0b938f1459ebd5cd",
+      "id": "3522963c1433b95f",
       "title": "陈日佳.全球航空供应链中的马来西亚 - 言路 - 天马行空 - 星洲人 - VIP文",
       "summary": "",
-      "source": "Sin Chew",
+      "source": "Sin Chew Daily",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlk0b0FrdUxCX0piS0hJMFNFaUplZTQ1dVJMLWQ2ekRsenR5SHdRUkhpZzZGMHpGVGpXWTZLSVlwZWxvbkZtSHRxU0F6NGFuaEppVGJrQkJyam5GcVNublNCam4tb21ESXMwTmloZ2pMQ3BiRXZNeXBLYndJMlBSUVBn?oc=5",
       "published_at": "2026-12-19T22:02:39Z",
       "category": "综合",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "0683da74419cd2d4",
+      "title": "高容量电池需求推动纯硅纳米颗粒负极市场增长，展望至2035年 - 新闻和统计",
+      "summary": "",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV21zZmIzbE5odmNWSzJiMVVjaDNEYXNVbVVsMkctNHhIRHdCOGZGQlhmXzA1cGFFd25OQUE1UVhEWFpNMm1tV3Y3SDJfeEoycUZmWThKWUpISVRLZjVoaVhKcGozVjB1LWtOVDhmdU13TTJaNFlzRi1WQXR3VUppV3BEU280bUFldXh0enlIQ0o0OGJMZzBqRFMzU0ZSNUNUNjJFT3VwTmlEbDVmU21YU2dqd2hCVjB5UFNzaENqci1yR19LVzlaUVJ0dFJhVEFDaXUzXzFwZmhRTS1fZGU2WGlxMUM?oc=5",
+      "published_at": "2026-12-19T22:31:24Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -36,12 +91,34 @@
       "origin": "RSS自动聚合"
     },
     {
+      "id": "0b85be164aabf1b2",
+      "title": "黄仁勋：不曾向中国走私半导体…不认为爱丽丝·黄是中国间谍",
+      "summary": "",
+      "source": "朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlFyVVRwQWpob2d6SlN1UlY3cGZxUlI2WWtva3IyUzFCbkZrVnFWVVo3bXJCVG0wMmVTam5OOVBkUkVIZlB3OW1XbTRoWW5LdllkQlNmeUZkRDNyVnpEZ0lFQnRPTklqdmdVQm5TTlV5TE04VGctMXp2aUxSVXE4RFpIbVdxVUUzd3lhc1AxZGpnbkh5cXBiaQ?oc=5",
+      "published_at": "2026-12-19T21:16:54Z",
+      "category": "科技原料",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
       "id": "b13fef084561aabc",
       "title": "腾龙股份（603158.SH）新增一起对外投资，被投资公司为常州腾龙汽车热管理系统有限公司_公司新闻",
       "summary": "",
       "source": "证券之星",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hS2NMbXRNNUtod3ljUTFEdWhOWlNTS2tfRlVxUkZ4UXNYQUlTcElaeGdsNFNvdTZmY2JEb1hKWEVKSk1EUkZCcHVYVzlzMnJMSGNLOW1scVNIZE93blVwb3JYdEY?oc=5",
       "published_at": "2026-12-19T20:03:37Z",
+      "category": "产能布局",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "1c5d406bb6fbe0af",
+      "title": "中国船舶（600150.SH）新增一起对外投资，被投资公司为中船（青岛）轨道交通装备有限公司_公司新闻",
+      "summary": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VeVZFQ2pkNGRGcWxYNm9neHlESXhiVzluejU0WnltTTY4bE83eDlHNHgwd0Z5YTRZaV9HdldiOVp3VnRZVVFEQ1ZkVmVtbUlKQlZJelV5czBlVjczTl85ZXlKX2c?oc=5",
+      "published_at": "2026-12-19T20:03:32Z",
       "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
@@ -142,6 +219,17 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83WVE3UGM5SDFISWFrMFY4bzI2bHBYVFBVaFZiNjFiV0lhejVpTi1nZGZxR0VKeFpneHpWU01MM1BySERodWJnZzlwNk1hTHF0YWFPbXJXT2cyTXJJeHp0a1phYWVQUzhjSVBv?oc=5",
       "published_at": "2026-12-19T12:58:55Z",
       "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "b1e8d96c008a85c5",
+      "title": "大模型“调兵”，小模型“打仗”：菜鸟供应链AI的野心与账本",
+      "summary": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nMUFla29ROUM2OUxOZHdIdjltMjEyTTZKM2lNVWxQazlDU2tJLVRrTkpyQjhKOXRlVkhXUlN5ZUpwV0tpN2lkNw?oc=5",
+      "published_at": "2026-12-19T12:17:00Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -373,6 +461,17 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QeVBXdlVMNlhhcmUyUjc1czU0aXhxelRGUGE4aG1PU0dVQ3NUdW13Wk82ZkI5Zk5MSk00WGNmSHhXV0ZheVVWX0RuWWkxSjVMQThmVURJNUJSWE9X?oc=5",
       "published_at": "2026-12-19T01:32:00Z",
       "category": "物流风险",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "4c82ee8dab4979a8",
+      "title": "中国与美国努力延长贸易休战安排 - 新闻和统计",
+      "summary": "",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajBFckFDNjBXY2I5eEZmZ0N4ZHpsYjNXN2tCVHJXRlpxdE8zOUo4cjBjVFoyR2I5bG9sTEpGY3M2LWVWOU9TbUZtaDc1OFV1V1daWUlKT2p3NU1xNWdUdXA4TFFqaFBCZE9WUnh2MnFkNWhDM3QxQThlV1kyS3d1aWYzTVh2c2tRSjhJZ1J5V2dRdkxz?oc=5",
+      "published_at": "2026-12-19T01:24:04Z",
+      "category": "科技原料",
       "language": "中文",
       "origin": "RSS自动聚合"
     },
@@ -702,6 +801,17 @@
       "source": "8world",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWVNTUkzM21HY3FHbjBnZFZqNjJpODNoTGFkTDlxNnpkaXJKbEdBZ2JQU1pVUkpMVlQxUzZRQklraUd2ZV9vT2IxalM3RmZ2MC1CQi1HdHBMRDg3cktKRjFHNVZCZkVoaHFUZ01VdW1kTXhUQ2tELUhZLS1iNmRqcS1POEJxaVpWVGJPbnlHSXVvQWpJN29lWTNJQ3J1WHM?oc=5",
       "published_at": "2026-12-18T12:21:23Z",
+      "category": "贸易政策",
+      "language": "中文",
+      "origin": "RSS自动聚合"
+    },
+    {
+      "id": "8592cb3702beb788",
+      "title": "自贸港封关一年 零关税货值386.4亿人民币",
+      "summary": "",
+      "source": "on.cc東網",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUZkS1ptR2YtNExSV2FxejBwak8xemJfM19hcFhPbmVwdTgwNXIzSjFFWW1ac3FBZXo0MlBON3dGanQ5UGxQSUhYQ1Qzd3NQc0pKRlNDZkhJTUV3Y2VkMjBwUU5keGdjdDhLZVd4eXQwazZUTVpCUDk5Vkt0WDRCVU4tYVVrUzh4U3B5d0t5bDFNWTNWdFpUSA?oc=5",
+      "published_at": "2026-12-18T11:44:37Z",
       "category": "贸易政策",
       "language": "中文",
       "origin": "RSS自动聚合"
@@ -1598,17 +1708,6 @@
       "origin": "RSS自动聚合"
     },
     {
-      "id": "0b85be164aabf1b2",
-      "title": "黄仁勋：不曾向中国走私半导体…不认为爱丽丝·黄是中国间谍",
-      "summary": "",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUW9uYnFRVVZURGZYS3Z4N3VEQXBHQTJtT3ZlYVNDYnp2SGRSd1V6YWNXUmNvUWI5UUpnZllFQldCMU1DZ3pzSjNTOU5WRlBaLUt4WHNCc3o4QW1qZVUyYUZCRU1nV0xUakNJdjVmY1NkZjdZRHU1MTltYno1LVFhSnZtZDZXTmVEbW9rREZBQ25sRUpNXzU0SXJCUVZiLW8?oc=5",
-      "published_at": "2026-12-17T17:48:40Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
       "id": "b4770e7f09636571",
       "title": "纺织服装企业希望关税稳定能够创造竞争空间。",
       "summary": "",
@@ -1879,105 +1978,6 @@
       "source": "QQ News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xbnBVTW1wQWZSdkluaGpVQXRubnZ6SkJZSWJYYlE5MzhreWo3cVpQSjVoYWoyVjVCdkhqZE9TQjV4RU1odTdKQjRCYmJXTl8xUWJlNTZR?oc=5",
       "published_at": "2026-12-17T08:16:23Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "bbaf4704a2b86915",
-      "title": "14个国家和地区采购团来中国找供应商",
-      "summary": "",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYU1BOTFuWWtpZnUxQ3RLZ0lQRVJXSlRLYl80dURtb3c1XzFjMmFKbXN3eThDZWtkN2JZWVBWVTlqLVdCRnh2blZ3bGNVa3JyTzQ1NU1ocGpCeXc?oc=5",
-      "published_at": "2026-12-17T08:00:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "155d9c697f28c204",
-      "title": "14国采购需求汇聚，海外规划产能逼近685万辆",
-      "summary": "",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JcUN0eldTTWdrMXk1Qk8tZW9CbkZtQ1ZSVXBuTVBMV1d6OHRQTWt3YmZZcDlFS1ZWWXBzbFVFNW1aZ2huYTVRMkZ2XzVXY0ZQWjM1Y3pzTFB0OTV2OFE?oc=5",
-      "published_at": "2026-12-17T08:00:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "942f78c23580af62",
-      "title": "中山小榄一“工改”片区6个制造业项目集中摘牌 总投资超10亿元年内全部动工",
-      "summary": "",
-      "source": "新快网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Wd0dGY0ZLUnFvNWJfUC1wNVlsUlZreTJrV21jSWpFcTR2cFRkTE41N3NYR213bGpqZHhyXzhLNkphZ0dMd2V6TVJWSVlCVkM2a0x5YXpn?oc=5",
-      "published_at": "2026-12-17T11:04:00Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "bf906f1fa20e4d4f",
-      "title": "消费电子生意不好做，供应链开始转向算力市场",
-      "summary": "",
-      "source": "Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BUnNFcGZkX2lUcnFtZFRVWlVqVnFHTTFrcE9JZEN3ZlViUk40cWN2UUljdHlZTnIzdmNGeHhTRExmS0lWVmhaelU3R25URjVZMHRvbzZ5MDQ?oc=5",
-      "published_at": "2026-12-17T09:22:31Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "0e58b7bf603aea8b",
-      "title": "马拉维寄希望于稀土出口换取外汇",
-      "summary": "",
-      "source": "上海有色金属网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycHBWblR4b0U2Wng4VGEyUTJ0WDBhaDJna040T0h0anE3U0NBcUZZUUx6UVU1Yi1wMXZrSUZDLVlWQnJHc1BLeUZVMzZ1STgyLWxhVDAybjU3SUEyMFFCbWNRd0ZXVTJsSXRPV1NJVi1TQQ?oc=5",
-      "published_at": "2026-12-17T11:00:16Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "c4051fdaa697c5bd",
-      "title": "中国稀土集团注册资本为何突增9365%？",
-      "summary": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wMWVoZTVEYjN6eXRJX3FYdHV4ZG51UVRFVjJ6TnR2aE1qRzFxWmUwZDZ0N2FmWnpuVHgtVEtwdFp3R09WY0Y5NjItMWo1VkdRaVNNaWhDRXJhZFJfNGdNSndDMDllODRsQk5pRlI5V2NBdC1lbjJYVA?oc=5",
-      "published_at": "2026-12-17T10:34:56Z",
-      "category": "科技原料",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "3f9f9d8b3afd5acc",
-      "title": "承接广交会溢出效应供需双方“面对面”精准洽谈 广交会采购商“走进云浮”外贸基地供采对接活动举行",
-      "summary": "",
-      "source": "云浮市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCZnU3blJHZzhNT0QtRzBPMkhSaVNGcHJzU3Z4VnFXZUxvQ3RxVVRSOThVQW1ldnRXdnZDSGpWMmxyR0RLeXFPN3ExWi05R2duLTlBR2lBTXVHOGc0R0hxcDNmTGwzS0h0ZDlsTGlya3FRQQ?oc=5",
-      "published_at": "2026-12-17T08:42:51Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "55d76d4ad4ad155b",
-      "title": "印度首座稀土永磁体制造厂即将投产：年产能达500吨",
-      "summary": "",
-      "source": "TV BRICS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkJhdnhfbTdNT2RXZGVza051MDNYRk1ZSm9QWWgwZWhESXdLQnhSRlhfbWVzRlgteFl2MEl5cGdCRTJnWFZsd2E1dzA0ZVRMSzJwQmlacXlSdldEMVhyaG1LZk4tR0lYT2h0eFZZY1dBNXlmb0dQZC1fUldxajFCUmttMVBVMjZxWEFQUmlfVjlhMWx3MkFpNkdQOTF4UjJ6c0FVX3Y5ZGRBOEF3UHM1NUJkWGo?oc=5",
-      "published_at": "2026-12-17T08:40:46Z",
-      "category": "产能布局",
-      "language": "中文",
-      "origin": "RSS自动聚合"
-    },
-    {
-      "id": "e0ddf14b99165740",
-      "title": "制造业投资扩张仍面临供强需弱、盈利分化等因素约束｜宏观晚6点",
-      "summary": "",
-      "source": "Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXTGRHUFJ2VUNKX2ZsZUdGdWxVZzJJZDZJMGZ4bUtiak1RVTBpME5Ld2tHNHYwdWJhTVRQUFlVamc4Yzc4Z3JRaklhOGo2MzFCYk9Rc0o1bW4?oc=5",
-      "published_at": "2026-12-17T10:20:48Z",
       "category": "产能布局",
       "language": "中文",
       "origin": "RSS自动聚合"
